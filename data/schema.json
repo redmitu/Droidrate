@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Droidrate Device Catalog",
+  "type": "object",
+  "required": ["schemaVersion", "updated", "devices"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "updated": { "type": "string", "format": "date", "description": "YYYY-MM-DD date of this catalog revision" },
+    "source": { "type": "string" },
+    "note": { "type": "string" },
+    "devices": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/device" }
+    }
+  },
+  "$defs": {
+    "device": {
+      "type": "object",
+      "required": ["id", "brand", "model", "releaseDate", "discontinued", "osUpdatesUntil", "securityUpdatesUntil", "soc", "ramGb", "storageGb"],
+      "properties": {
+        "id": { "type": "string", "description": "Unique slug, e.g. google-pixel-10-pro" },
+        "brand": { "type": "string" },
+        "model": { "type": "string" },
+        "aliases": { "type": "array", "items": { "type": "string" }, "description": "Build.MODEL / marketing / regional codes" },
+        "codename": { "type": "string" },
+        "releaseDate": { "type": "string", "format": "date" },
+        "discontinued": { "type": "boolean", "description": "No longer sold new by the manufacturer" },
+        "osUpdatesUntil": { "type": ["string", "null"], "format": "date", "description": "Last published OS upgrade window" },
+        "securityUpdatesUntil": { "type": ["string", "null"], "format": "date" },
+        "osUpdatePolicy": { "type": "string", "description": "Human-readable manufacturer commitment" },
+        "launchPriceUsd": { "type": ["integer", "null"] },
+        "soc": { "type": "string", "description": "Must match a key in soc_tiers.json" },
+        "cpu": { "type": "string" },
+        "gpu": { "type": "string" },
+        "ramGb": { "type": "integer", "minimum": 0 },
+        "ramType": { "type": "string" },
+        "storageGb": { "type": "integer", "minimum": 0 },
+        "storageType": { "type": "string" },
+        "expandableStorage": { "type": "boolean" },
+        "display": {
+          "type": "object",
+          "required": ["sizeInches", "resolution", "panel", "refreshHz", "peakNits", "hdr", "protection"],
+          "properties": {
+            "sizeInches": { "type": "number" },
+            "resolution": { "type": "string" },
+            "panel": { "type": "string" },
+            "refreshHz": { "type": "integer" },
+            "peakNits": { "type": "integer" },
+            "hdr": { "type": "boolean" },
+            "protection": { "type": "string" }
+          }
+        },
+        "camera": {
+          "type": "object",
+          "required": ["mainMp", "ultrawideMp", "telephotoMp", "telephotoZoom", "frontMp", "video", "ois"],
+          "properties": {
+            "mainMp": { "type": "number" },
+            "ultrawideMp": { "type": "number" },
+            "telephotoMp": { "type": "number" },
+            "telephotoZoom": { "type": "number" },
+            "frontMp": { "type": "number" },
+            "video": { "type": "string" },
+            "ois": { "type": "boolean" }
+          }
+        },
+        "battery": {
+          "type": "object",
+          "required": ["capacityMah", "wiredW", "wirelessW", "reverseWirelessW"],
+          "properties": {
+            "capacityMah": { "type": "integer" },
+            "wiredW": { "type": "integer" },
+            "wirelessW": { "type": "number" },
+            "reverseWirelessW": { "type": "integer" }
+          }
+        },
+        "connectivity": {
+          "type": "object",
+          "required": ["network", "wifi", "bluetooth", "nfc", "usb", "satellite"],
+          "properties": {
+            "network": { "type": "string" },
+            "wifi": { "type": "string" },
+            "bluetooth": { "type": "string" },
+            "nfc": { "type": "boolean" },
+            "usb": { "type": "string" },
+            "satellite": { "type": "boolean" }
+          }
+        },
+        "build": {
+          "type": "object",
+          "required": ["ipRating", "frame", "back", "weightG", "thicknessMm", "biometrics"],
+          "properties": {
+            "ipRating": { "type": "string" },
+            "frame": { "type": "string" },
+            "back": { "type": "string" },
+            "weightG": { "type": "integer" },
+            "thicknessMm": { "type": "number" },
+            "biometrics": { "type": "string" }
+          }
+        },
+        "sensors": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

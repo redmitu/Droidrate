@@ -1,0 +1,47 @@
+name: Bug report
+description: Something in Droidrate is crashing or behaving incorrectly
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting! Please include as much detail as possible.
+  - type: input
+    id: device
+    attributes:
+      label: Phone model
+      placeholder: e.g. Google Pixel 8 Pro
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      placeholder: e.g. Android 16 (API 36)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Droidrate version
+      placeholder: e.g. 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: 1. Open app 2. Tap Breakdown 3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Crash log / stack trace (if any)
+      render: text

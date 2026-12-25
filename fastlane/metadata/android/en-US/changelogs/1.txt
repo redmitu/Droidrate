@@ -1,0 +1,1 @@
+Initial release: hardware rating out of 10.0, per-option breakdown, online catalog, discontinued/OS/security update awareness, device comparison, and Material 3 UI.

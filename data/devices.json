@@ -1,0 +1,5713 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-25",
+  "source": "Droidrate curated catalog (manufacturer spec sheets and official update policies)",
+  "note": "Discontinued = no longer sold new by the manufacturer. Support dates are official published end-of-update windows where known; estimates are otherwise conservative.",
+  "devices": [
+    {
+      "id": "google-pixel-10-pro-xl",
+      "brand": "Google",
+      "model": "Pixel 10 Pro XL",
+      "aliases": [
+        "Pixel 10 Pro XL",
+        "GGH2X"
+      ],
+      "codename": "mustang",
+      "releaseDate": "2025-08-28",
+      "discontinued": false,
+      "osUpdatesUntil": "2032-08-01",
+      "securityUpdatesUntil": "2032-08-01",
+      "osUpdatePolicy": "7 years of OS and security updates from launch",
+      "launchPriceUsd": 1199,
+      "soc": "Google Tensor G5",
+      "cpu": "1x3.78 GHz Cortex-X4 + 5x3.05 GHz + 2x2.25 GHz",
+      "gpu": "Imagination DXT-12-7976",
+      "ramGb": 16,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.8,
+        "resolution": "1344x2992",
+        "panel": "LTPO OLED",
+        "refreshHz": 120,
+        "peakNits": 3300,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 48,
+        "telephotoMp": 48,
+        "telephotoZoom": 5,
+        "frontMp": 42,
+        "video": "8K/30, 4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5200,
+        "wiredW": 45,
+        "wirelessW": 25,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": true
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 221,
+        "thicknessMm": 8.5,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Flagship Pixel with 7-year support window and Tensor G5."
+    },
+    {
+      "id": "google-pixel-10-pro",
+      "brand": "Google",
+      "model": "Pixel 10 Pro",
+      "aliases": [
+        "Pixel 10 Pro",
+        "GGH2X"
+      ],
+      "codename": "blazer",
+      "releaseDate": "2025-08-28",
+      "discontinued": false,
+      "osUpdatesUntil": "2032-08-01",
+      "securityUpdatesUntil": "2032-08-01",
+      "osUpdatePolicy": "7 years of OS and security updates from launch",
+      "launchPriceUsd": 999,
+      "soc": "Google Tensor G5",
+      "cpu": "1x3.78 GHz Cortex-X4 + 5x3.05 GHz + 2x2.25 GHz",
+      "gpu": "Imagination DXT-12-7976",
+      "ramGb": 16,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.3,
+        "resolution": "1280x2856",
+        "panel": "LTPO OLED",
+        "refreshHz": 120,
+        "peakNits": 3000,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 48,
+        "telephotoMp": 48,
+        "telephotoZoom": 5,
+        "frontMp": 42,
+        "video": "8K/30, 4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4870,
+        "wiredW": 45,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": true
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 207,
+        "thicknessMm": 8.6,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "google-pixel-10",
+      "brand": "Google",
+      "model": "Pixel 10",
+      "aliases": [
+        "Pixel 10",
+        "GBD2X"
+      ],
+      "codename": "frankel",
+      "releaseDate": "2025-08-28",
+      "discontinued": false,
+      "osUpdatesUntil": "2032-08-01",
+      "securityUpdatesUntil": "2032-08-01",
+      "osUpdatePolicy": "7 years of OS and security updates from launch",
+      "launchPriceUsd": 799,
+      "soc": "Google Tensor G5",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.3,
+        "resolution": "1080x2424",
+        "panel": "OLED",
+        "refreshHz": 120,
+        "peakNits": 3000,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 48,
+        "ultrawideMp": 13,
+        "telephotoMp": 10.8,
+        "telephotoZoom": 5,
+        "frontMp": 10.5,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4970,
+        "wiredW": 30,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 204,
+        "thicknessMm": 8.6,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "google-pixel-10a",
+      "brand": "Google",
+      "model": "Pixel 10a",
+      "aliases": [
+        "Pixel 10a",
+        "GKL2X"
+      ],
+      "codename": "tegu",
+      "releaseDate": "2026-05-20",
+      "discontinued": false,
+      "osUpdatesUntil": "2033-05-01",
+      "securityUpdatesUntil": "2033-05-01",
+      "osUpdatePolicy": "7 years of OS and security updates from launch",
+      "launchPriceUsd": 499,
+      "soc": "Google Tensor G4",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 3.1",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.3,
+        "resolution": "1080x2424",
+        "panel": "OLED",
+        "refreshHz": 120,
+        "peakNits": 2700,
+        "hdr": true,
+        "protection": "Gorilla Glass 3"
+      },
+      "camera": {
+        "mainMp": 48,
+        "ultrawideMp": 13,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 11,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5100,
+        "wiredW": 30,
+        "wirelessW": 0,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 6E",
+        "bluetooth": "5.3",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 186,
+        "thicknessMm": 8.9,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Midrange Pixel with the same 7-year update promise."
+    },
+    {
+      "id": "google-pixel-9-pro-xl",
+      "brand": "Google",
+      "model": "Pixel 9 Pro XL",
+      "aliases": [
+        "Pixel 9 Pro XL",
+        "GGX8B"
+      ],
+      "codename": "komatsu",
+      "releaseDate": "2024-08-22",
+      "discontinued": true,
+      "osUpdatesUntil": "2031-08-01",
+      "securityUpdatesUntil": "2031-08-01",
+      "osUpdatePolicy": "7 years of OS and security updates from launch",
+      "launchPriceUsd": 1099,
+      "soc": "Google Tensor G4",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 16,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.8,
+        "resolution": "1344x2992",
+        "panel": "LTPO OLED",
+        "refreshHz": 120,
+        "peakNits": 3000,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 48,
+        "telephotoMp": 48,
+        "telephotoZoom": 5,
+        "frontMp": 42,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5060,
+        "wiredW": 37,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": true
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 221,
+        "thicknessMm": 8.5,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "google-pixel-9-pro",
+      "brand": "Google",
+      "model": "Pixel 9 Pro",
+      "aliases": [
+        "Pixel 9 Pro",
+        "GGX8B"
+      ],
+      "codename": "caiman",
+      "releaseDate": "2024-09-04",
+      "discontinued": true,
+      "osUpdatesUntil": "2031-09-01",
+      "securityUpdatesUntil": "2031-09-01",
+      "osUpdatePolicy": "7 years of OS and security updates from launch",
+      "launchPriceUsd": 999,
+      "soc": "Google Tensor G4",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 16,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.3,
+        "resolution": "1280x2856",
+        "panel": "LTPO OLED",
+        "refreshHz": 120,
+        "peakNits": 3000,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 48,
+        "telephotoMp": 48,
+        "telephotoZoom": 5,
+        "frontMp": 42,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4700,
+        "wiredW": 27,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": true
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 199,
+        "thicknessMm": 8.5,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "google-pixel-9",
+      "brand": "Google",
+      "model": "Pixel 9",
+      "aliases": [
+        "Pixel 9",
+        "GEC2X"
+      ],
+      "codename": "tokay",
+      "releaseDate": "2024-08-22",
+      "discontinued": true,
+      "osUpdatesUntil": "2031-08-01",
+      "securityUpdatesUntil": "2031-08-01",
+      "osUpdatePolicy": "7 years of OS and security updates from launch",
+      "launchPriceUsd": 799,
+      "soc": "Google Tensor G4",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.3,
+        "resolution": "1080x2424",
+        "panel": "OLED",
+        "refreshHz": 120,
+        "peakNits": 2700,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 48,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 10.5,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4700,
+        "wiredW": 27,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 198,
+        "thicknessMm": 8.5,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "google-pixel-9a",
+      "brand": "Google",
+      "model": "Pixel 9a",
+      "aliases": [
+        "Pixel 9a",
+        "GQX7B"
+      ],
+      "codename": "tegu",
+      "releaseDate": "2025-03-19",
+      "discontinued": false,
+      "osUpdatesUntil": "2032-03-01",
+      "securityUpdatesUntil": "2032-03-01",
+      "osUpdatePolicy": "7 years of OS and security updates from launch",
+      "launchPriceUsd": 499,
+      "soc": "Google Tensor G4",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 3.1",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.3,
+        "resolution": "1080x2424",
+        "panel": "OLED",
+        "refreshHz": 120,
+        "peakNits": 2700,
+        "hdr": true,
+        "protection": "Gorilla Glass 3"
+      },
+      "camera": {
+        "mainMp": 48,
+        "ultrawideMp": 13,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 10.5,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5100,
+        "wiredW": 23,
+        "wirelessW": 7.5,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 6E",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 186,
+        "thicknessMm": 8.9,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "google-pixel-8-pro",
+      "brand": "Google",
+      "model": "Pixel 8 Pro",
+      "aliases": [
+        "Pixel 8 Pro",
+        "GC3VE"
+      ],
+      "codename": "husky",
+      "releaseDate": "2023-10-04",
+      "discontinued": true,
+      "osUpdatesUntil": "2030-10-01",
+      "securityUpdatesUntil": "2030-10-01",
+      "osUpdatePolicy": "7 years of OS, security and Pixel Feature Drops",
+      "launchPriceUsd": 999,
+      "soc": "Google Tensor G3",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.7,
+        "resolution": "1344x2992",
+        "panel": "LTPO OLED",
+        "refreshHz": 120,
+        "peakNits": 2400,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 48,
+        "telephotoMp": 48,
+        "telephotoZoom": 5,
+        "frontMp": 10.5,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5050,
+        "wiredW": 30,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": true
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 213,
+        "thicknessMm": 8.8,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "google-pixel-8",
+      "brand": "Google",
+      "model": "Pixel 8",
+      "aliases": [
+        "Pixel 8",
+        "G9BQD"
+      ],
+      "codename": "shiba",
+      "releaseDate": "2023-10-04",
+      "discontinued": true,
+      "osUpdatesUntil": "2030-10-01",
+      "securityUpdatesUntil": "2030-10-01",
+      "osUpdatePolicy": "7 years of OS, security and Pixel Feature Drops",
+      "launchPriceUsd": 699,
+      "soc": "Google Tensor G3",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.2,
+        "resolution": "1080x2400",
+        "panel": "OLED",
+        "refreshHz": 120,
+        "peakNits": 2000,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 12,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 10.5,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4575,
+        "wiredW": 27,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 187,
+        "thicknessMm": 8.9,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "google-pixel-8a",
+      "brand": "Google",
+      "model": "Pixel 8a",
+      "aliases": [
+        "Pixel 8a",
+        "G1BQD"
+      ],
+      "codename": "akita",
+      "releaseDate": "2024-05-14",
+      "discontinued": true,
+      "osUpdatesUntil": "2031-05-01",
+      "securityUpdatesUntil": "2031-05-01",
+      "osUpdatePolicy": "7 years of OS, security and Pixel Feature Drops",
+      "launchPriceUsd": 499,
+      "soc": "Google Tensor G3",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.1,
+        "resolution": "1080x2400",
+        "panel": "OLED",
+        "refreshHz": 120,
+        "peakNits": 2000,
+        "hdr": true,
+        "protection": "Gorilla Glass 3"
+      },
+      "camera": {
+        "mainMp": 64,
+        "ultrawideMp": 13,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 13,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4500,
+        "wiredW": 23,
+        "wirelessW": 7.5,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 6E",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 188,
+        "thicknessMm": 8.9,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "google-pixel-7-pro",
+      "brand": "Google",
+      "model": "Pixel 7 Pro",
+      "aliases": [
+        "Pixel 7 Pro",
+        "GP4BC"
+      ],
+      "codename": "cheetah",
+      "releaseDate": "2022-10-06",
+      "discontinued": true,
+      "osUpdatesUntil": "2027-10-01",
+      "securityUpdatesUntil": "2027-10-01",
+      "osUpdatePolicy": "5 years of OS and security updates from launch",
+      "launchPriceUsd": 899,
+      "soc": "Google Tensor G2",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.7,
+        "resolution": "1440x3120",
+        "panel": "LTPO OLED",
+        "refreshHz": 120,
+        "peakNits": 1500,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 12,
+        "telephotoMp": 48,
+        "telephotoZoom": 5,
+        "frontMp": 10.8,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 23,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 212,
+        "thicknessMm": 8.9,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "google-pixel-7",
+      "brand": "Google",
+      "model": "Pixel 7",
+      "aliases": [
+        "Pixel 7",
+        "GVU6C",
+        "GQML3"
+      ],
+      "codename": "panther",
+      "releaseDate": "2022-10-06",
+      "discontinued": true,
+      "osUpdatesUntil": "2027-10-01",
+      "securityUpdatesUntil": "2027-10-01",
+      "osUpdatePolicy": "5 years of OS and security updates from launch",
+      "launchPriceUsd": 599,
+      "soc": "Google Tensor G2",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.3,
+        "resolution": "1080x2400",
+        "panel": "OLED",
+        "refreshHz": 90,
+        "peakNits": 1400,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 12,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 10.8,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4355,
+        "wiredW": 20,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 195,
+        "thicknessMm": 8.7,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "google-pixel-7a",
+      "brand": "Google",
+      "model": "Pixel 7a",
+      "aliases": [
+        "Pixel 7a",
+        "GKB4C"
+      ],
+      "codename": "lynx",
+      "releaseDate": "2023-05-11",
+      "discontinued": true,
+      "osUpdatesUntil": "2028-05-01",
+      "securityUpdatesUntil": "2028-05-01",
+      "osUpdatePolicy": "5 years of OS and security updates from launch",
+      "launchPriceUsd": 449,
+      "soc": "Google Tensor G2",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.1,
+        "resolution": "1080x2400",
+        "panel": "OLED",
+        "refreshHz": 90,
+        "peakNits": 1400,
+        "hdr": true,
+        "protection": "Gorilla Glass 3"
+      },
+      "camera": {
+        "mainMp": 64,
+        "ultrawideMp": 13,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 13,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4385,
+        "wiredW": 18,
+        "wirelessW": 7.5,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 193,
+        "thicknessMm": 9.0,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "google-pixel-6-pro",
+      "brand": "Google",
+      "model": "Pixel 6 Pro",
+      "aliases": [
+        "Pixel 6 Pro",
+        "GLUOG"
+      ],
+      "codename": "raven",
+      "releaseDate": "2021-10-28",
+      "discontinued": true,
+      "osUpdatesUntil": "2026-10-01",
+      "securityUpdatesUntil": "2026-10-01",
+      "osUpdatePolicy": "5 years of OS and security updates from launch",
+      "launchPriceUsd": 899,
+      "soc": "Google Tensor",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.7,
+        "resolution": "1440x3120",
+        "panel": "LTPO OLED",
+        "refreshHz": 120,
+        "peakNits": 800,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 12,
+        "telephotoMp": 48,
+        "telephotoZoom": 4,
+        "frontMp": 10.8,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 30,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 210,
+        "thicknessMm": 8.9,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "google-pixel-6",
+      "brand": "Google",
+      "model": "Pixel 6",
+      "aliases": [
+        "Pixel 6",
+        "G8VOU",
+        "GB7N6"
+      ],
+      "codename": "oriole",
+      "releaseDate": "2021-10-28",
+      "discontinued": true,
+      "osUpdatesUntil": "2026-10-01",
+      "securityUpdatesUntil": "2026-10-01",
+      "osUpdatePolicy": "5 years of OS and security updates from launch",
+      "launchPriceUsd": 599,
+      "soc": "Google Tensor",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.4,
+        "resolution": "1080x2400",
+        "panel": "OLED",
+        "refreshHz": 90,
+        "peakNits": 800,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 12,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 8,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4614,
+        "wiredW": 30,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 207,
+        "thicknessMm": 8.9,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "google-pixel-6a",
+      "brand": "Google",
+      "model": "Pixel 6a",
+      "aliases": [
+        "Pixel 6a",
+        "G1S72",
+        "G44BD"
+      ],
+      "codename": "bluejay",
+      "releaseDate": "2022-07-28",
+      "discontinued": true,
+      "osUpdatesUntil": "2027-07-01",
+      "securityUpdatesUntil": "2027-07-01",
+      "osUpdatePolicy": "5 years of OS and security updates from launch",
+      "launchPriceUsd": 449,
+      "soc": "Google Tensor",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 6,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 3.1",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.1,
+        "resolution": "1080x2400",
+        "panel": "OLED",
+        "refreshHz": 60,
+        "peakNits": 800,
+        "hdr": true,
+        "protection": "Gorilla Glass 3"
+      },
+      "camera": {
+        "mainMp": 12.2,
+        "ultrawideMp": 12,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 8,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4410,
+        "wiredW": 18,
+        "wirelessW": 15,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 178,
+        "thicknessMm": 8.9,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "google-pixel-5",
+      "brand": "Google",
+      "model": "Pixel 5",
+      "aliases": [
+        "Pixel 5",
+        "GF5KQ",
+        "GD1YQ"
+      ],
+      "codename": "redfin",
+      "releaseDate": "2020-10-15",
+      "discontinued": true,
+      "osUpdatesUntil": "2023-10-01",
+      "securityUpdatesUntil": "2023-08-01",
+      "osUpdatePolicy": "3 years OS + 3 years security updates (ended)",
+      "launchPriceUsd": 699,
+      "soc": "Qualcomm Snapdragon 765G",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR4X",
+      "storageGb": 128,
+      "storageType": "UFS 3.1",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.0,
+        "resolution": "1080x2340",
+        "panel": "OLED",
+        "refreshHz": 90,
+        "peakNits": 800,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 12.2,
+        "ultrawideMp": 16,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 8,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4080,
+        "wiredW": 18,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 151,
+        "thicknessMm": 8.0,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Compact beloved Pixel; official OS and security updates have ended."
+    },
+    {
+      "id": "google-pixel-4a-5g",
+      "brand": "Google",
+      "model": "Pixel 4a (5G)",
+      "aliases": [
+        "Pixel 4a (5G)",
+        "G6NQQ"
+      ],
+      "codename": "bramble",
+      "releaseDate": "2020-12-03",
+      "discontinued": true,
+      "osUpdatesUntil": "2023-12-01",
+      "securityUpdatesUntil": "2023-10-01",
+      "osUpdatePolicy": "3 years OS + 3 years security updates (ended)",
+      "launchPriceUsd": 499,
+      "soc": "Qualcomm Snapdragon 765G",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 6,
+      "ramType": "LPDDR4X",
+      "storageGb": 128,
+      "storageType": "UFS 3.1",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.2,
+        "resolution": "1080x2340",
+        "panel": "OLED",
+        "refreshHz": 90,
+        "peakNits": 700,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 12.2,
+        "ultrawideMp": 16,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 8,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4085,
+        "wiredW": 18,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 171,
+        "thicknessMm": 8.2,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "google-pixel-4-xl",
+      "brand": "Google",
+      "model": "Pixel 4 XL",
+      "aliases": [
+        "Pixel 4 XL",
+        "G013C"
+      ],
+      "codename": "coral",
+      "releaseDate": "2019-10-24",
+      "discontinued": true,
+      "osUpdatesUntil": "2022-10-01",
+      "securityUpdatesUntil": "2022-10-01",
+      "osUpdatePolicy": "3 years OS + 3 years security updates (ended)",
+      "launchPriceUsd": 999,
+      "soc": "Qualcomm Snapdragon 855",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 6,
+      "ramType": "LPDDR4X",
+      "storageGb": 128,
+      "storageType": "UFS 3.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.3,
+        "resolution": "1440x3040",
+        "panel": "OLED",
+        "refreshHz": 90,
+        "peakNits": 900,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 12.2,
+        "ultrawideMp": 12,
+        "telephotoMp": 16,
+        "telephotoZoom": 2,
+        "frontMp": 8,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 3700,
+        "wiredW": 18,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 193,
+        "thicknessMm": 8.2,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Motion Sense radar; no longer receives updates."
+    },
+    {
+      "id": "google-pixel-3-xl",
+      "brand": "Google",
+      "model": "Pixel 3 XL",
+      "aliases": [
+        "Pixel 3 XL",
+        "G013B"
+      ],
+      "codename": "crosshatch",
+      "releaseDate": "2018-10-18",
+      "discontinued": true,
+      "osUpdatesUntil": "2021-10-01",
+      "securityUpdatesUntil": "2021-10-01",
+      "osUpdatePolicy": "3 years OS + 3 years security updates (ended)",
+      "launchPriceUsd": 999,
+      "soc": "Qualcomm Snapdragon 845",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 4,
+      "ramType": "LPDDR4X",
+      "storageGb": 128,
+      "storageType": "UFS 2.1",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.3,
+        "resolution": "1440x2960",
+        "panel": "OLED",
+        "refreshHz": 60,
+        "peakNits": 700,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 12.2,
+        "ultrawideMp": 12,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 8,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 3430,
+        "wiredW": 18,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 5",
+        "bluetooth": "5.0",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 184,
+        "thicknessMm": 7.9,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Legacy device; discontinued and unsupported."
+    },
+    {
+      "id": "samsung-galaxy-s26-ultra",
+      "brand": "Samsung",
+      "model": "Galaxy S26 Ultra",
+      "aliases": [
+        "Galaxy S26 Ultra",
+        "SM-S948"
+      ],
+      "codename": "mars",
+      "releaseDate": "2026-02-25",
+      "discontinued": false,
+      "osUpdatesUntil": "2033-02-01",
+      "securityUpdatesUntil": "2033-02-01",
+      "osUpdatePolicy": "7 years of OS and security updates",
+      "launchPriceUsd": 1299,
+      "soc": "Qualcomm Snapdragon 8 Elite Gen 5",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 16,
+      "ramType": "LPDDR5X",
+      "storageGb": 512,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.9,
+        "resolution": "1440x3120",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 3000,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 200,
+        "ultrawideMp": 50,
+        "telephotoMp": 50,
+        "telephotoZoom": 5,
+        "frontMp": 12,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5200,
+        "wiredW": 60,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": true
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 218,
+        "thicknessMm": 8.2,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Samsung's current flagship with a 7-year support commitment."
+    },
+    {
+      "id": "samsung-galaxy-s25-ultra",
+      "brand": "Samsung",
+      "model": "Galaxy S25 Ultra",
+      "aliases": [
+        "Galaxy S25 Ultra",
+        "SM-S938"
+      ],
+      "codename": "titan",
+      "releaseDate": "2025-02-07",
+      "discontinued": true,
+      "osUpdatesUntil": "2032-02-01",
+      "securityUpdatesUntil": "2032-02-01",
+      "osUpdatePolicy": "7 years of OS and security updates",
+      "launchPriceUsd": 1299,
+      "soc": "Qualcomm Snapdragon 8 Elite",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.9,
+        "resolution": "1440x3120",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 2600,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 200,
+        "ultrawideMp": 50,
+        "telephotoMp": 50,
+        "telephotoZoom": 5,
+        "frontMp": 12,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 45,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": true
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 218,
+        "thicknessMm": 8.2,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "samsung-galaxy-s25",
+      "brand": "Samsung",
+      "model": "Galaxy S25",
+      "aliases": [
+        "Galaxy S25",
+        "SM-S931"
+      ],
+      "codename": "dawn",
+      "releaseDate": "2025-02-07",
+      "discontinued": true,
+      "osUpdatesUntil": "2032-02-01",
+      "securityUpdatesUntil": "2032-02-01",
+      "osUpdatePolicy": "7 years of OS and security updates",
+      "launchPriceUsd": 799,
+      "soc": "Qualcomm Snapdragon 8 Elite",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.2,
+        "resolution": "1080x2340",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 2600,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 12,
+        "telephotoMp": 10,
+        "telephotoZoom": 3,
+        "frontMp": 12,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4000,
+        "wiredW": 25,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 162,
+        "thicknessMm": 7.2,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "samsung-galaxy-s24-ultra",
+      "brand": "Samsung",
+      "model": "Galaxy S24 Ultra",
+      "aliases": [
+        "Galaxy S24 Ultra",
+        "SM-S928"
+      ],
+      "codename": "tama",
+      "releaseDate": "2024-01-31",
+      "discontinued": true,
+      "osUpdatesUntil": "2031-01-01",
+      "securityUpdatesUntil": "2031-01-01",
+      "osUpdatePolicy": "7 years of OS and security updates",
+      "launchPriceUsd": 1299,
+      "soc": "Qualcomm Snapdragon 8 Gen 3",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.8,
+        "resolution": "1440x3120",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 2600,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 200,
+        "ultrawideMp": 12,
+        "telephotoMp": 50,
+        "telephotoZoom": 5,
+        "frontMp": 12,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 45,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": true
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 232,
+        "thicknessMm": 8.6,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "samsung-galaxy-s24",
+      "brand": "Samsung",
+      "model": "Galaxy S24",
+      "aliases": [
+        "Galaxy S24",
+        "SM-S921"
+      ],
+      "codename": "coral",
+      "releaseDate": "2024-01-31",
+      "discontinued": true,
+      "osUpdatesUntil": "2031-01-01",
+      "securityUpdatesUntil": "2031-01-01",
+      "osUpdatePolicy": "7 years of OS and security updates",
+      "launchPriceUsd": 799,
+      "soc": "Qualcomm Snapdragon 8 Gen 3",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.2,
+        "resolution": "1080x2340",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 2600,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 12,
+        "telephotoMp": 10,
+        "telephotoZoom": 3,
+        "frontMp": 12,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4000,
+        "wiredW": 25,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 167,
+        "thicknessMm": 7.6,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "samsung-galaxy-s23-ultra",
+      "brand": "Samsung",
+      "model": "Galaxy S23 Ultra",
+      "aliases": [
+        "Galaxy S23 Ultra",
+        "SM-S918"
+      ],
+      "codename": "discovery",
+      "releaseDate": "2023-02-17",
+      "discontinued": true,
+      "osUpdatesUntil": "2030-02-01",
+      "securityUpdatesUntil": "2030-02-01",
+      "osUpdatePolicy": "4 years OS + 5 years security updates",
+      "launchPriceUsd": 1199,
+      "soc": "Qualcomm Snapdragon 8 Gen 2",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.8,
+        "resolution": "1440x3088",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1750,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 200,
+        "ultrawideMp": 12,
+        "telephotoMp": 10,
+        "telephotoZoom": 3,
+        "frontMp": 12,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 45,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 234,
+        "thicknessMm": 8.9,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "samsung-galaxy-s23",
+      "brand": "Samsung",
+      "model": "Galaxy S23",
+      "aliases": [
+        "Galaxy S23",
+        "SM-S911"
+      ],
+      "codename": "diamond",
+      "releaseDate": "2023-02-17",
+      "discontinued": true,
+      "osUpdatesUntil": "2030-02-01",
+      "securityUpdatesUntil": "2030-02-01",
+      "osUpdatePolicy": "4 years OS + 5 years security updates",
+      "launchPriceUsd": 799,
+      "soc": "Qualcomm Snapdragon 8 Gen 2",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.1,
+        "resolution": "1080x2340",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1750,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 12,
+        "telephotoMp": 10,
+        "telephotoZoom": 3,
+        "frontMp": 12,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 3900,
+        "wiredW": 25,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 168,
+        "thicknessMm": 7.6,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "samsung-galaxy-s22-ultra",
+      "brand": "Samsung",
+      "model": "Galaxy S22 Ultra",
+      "aliases": [
+        "Galaxy S22 Ultra",
+        "SM-S908"
+      ],
+      "codename": "b0q",
+      "releaseDate": "2022-02-25",
+      "discontinued": true,
+      "osUpdatesUntil": "2027-02-01",
+      "securityUpdatesUntil": "2027-02-01",
+      "osUpdatePolicy": "4 years OS + 5 years security updates",
+      "launchPriceUsd": 1199,
+      "soc": "Qualcomm Snapdragon 8 Gen 1",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.8,
+        "resolution": "1440x3088",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1750,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 108,
+        "ultrawideMp": 12,
+        "telephotoMp": 10,
+        "telephotoZoom": 3,
+        "frontMp": 40,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 45,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 228,
+        "thicknessMm": 8.9,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "samsung-galaxy-s21-ultra",
+      "brand": "Samsung",
+      "model": "Galaxy S21 Ultra",
+      "aliases": [
+        "Galaxy S21 Ultra",
+        "SM-G998"
+      ],
+      "codename": "p3q",
+      "releaseDate": "2021-01-29",
+      "discontinued": true,
+      "osUpdatesUntil": "2025-01-01",
+      "securityUpdatesUntil": "2026-01-01",
+      "osUpdatePolicy": "4 years OS + 5 years security updates (OS ended)",
+      "launchPriceUsd": 1199,
+      "soc": "Qualcomm Snapdragon 888",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.8,
+        "resolution": "1440x3200",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1500,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 108,
+        "ultrawideMp": 12,
+        "telephotoMp": 10,
+        "telephotoZoom": 5,
+        "frontMp": 40,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 25,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 227,
+        "thicknessMm": 8.9,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "OS upgrades ended; security maintenance window is closing."
+    },
+    {
+      "id": "samsung-galaxy-s21",
+      "brand": "Samsung",
+      "model": "Galaxy S21",
+      "aliases": [
+        "Galaxy S21",
+        "SM-G991"
+      ],
+      "codename": "p1q",
+      "releaseDate": "2021-01-29",
+      "discontinued": true,
+      "osUpdatesUntil": "2025-01-01",
+      "securityUpdatesUntil": "2026-01-01",
+      "osUpdatePolicy": "4 years OS + 5 years security updates (OS ended)",
+      "launchPriceUsd": 799,
+      "soc": "Qualcomm Snapdragon 888",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.2,
+        "resolution": "1080x2400",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1300,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 64,
+        "ultrawideMp": 12,
+        "telephotoMp": 64,
+        "telephotoZoom": 3,
+        "frontMp": 10,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4000,
+        "wiredW": 25,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 171,
+        "thicknessMm": 7.9,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "samsung-galaxy-s20-ultra",
+      "brand": "Samsung",
+      "model": "Galaxy S20 Ultra",
+      "aliases": [
+        "Galaxy S20 Ultra",
+        "SM-G988"
+      ],
+      "codename": "x1q",
+      "releaseDate": "2020-03-13",
+      "discontinued": true,
+      "osUpdatesUntil": "2023-03-01",
+      "securityUpdatesUntil": "2025-03-01",
+      "osUpdatePolicy": "3 years OS + 4 years security (ended)",
+      "launchPriceUsd": 1399,
+      "soc": "Qualcomm Snapdragon 865",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.9,
+        "resolution": "1440x3200",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1200,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 108,
+        "ultrawideMp": 12,
+        "telephotoMp": 48,
+        "telephotoZoom": 5,
+        "frontMp": 40,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 45,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 220,
+        "thicknessMm": 8.8,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Security updates ended."
+    },
+    {
+      "id": "samsung-galaxy-s10-plus",
+      "brand": "Samsung",
+      "model": "Galaxy S10+",
+      "aliases": [
+        "Galaxy S10+",
+        "SM-G975"
+      ],
+      "codename": "beyond2",
+      "releaseDate": "2019-03-08",
+      "discontinued": true,
+      "osUpdatesUntil": "2022-03-01",
+      "securityUpdatesUntil": "2023-03-01",
+      "osUpdatePolicy": "3 years OS + 4 years security (ended)",
+      "launchPriceUsd": 999,
+      "soc": "Qualcomm Snapdragon 855",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR4X",
+      "storageGb": 128,
+      "storageType": "UFS 3.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.4,
+        "resolution": "1440x3040",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 60,
+        "peakNits": 1200,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 12,
+        "ultrawideMp": 12,
+        "telephotoMp": 12,
+        "telephotoZoom": 2,
+        "frontMp": 10,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4100,
+        "wiredW": 15,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 6",
+        "bluetooth": "5.0",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 205,
+        "thicknessMm": 8.5,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Discontinued and unsupported; classic compact-flagship design."
+    },
+    {
+      "id": "samsung-galaxy-s9-plus",
+      "brand": "Samsung",
+      "model": "Galaxy S9+",
+      "aliases": [
+        "Galaxy S9+",
+        "SM-G965"
+      ],
+      "codename": "star2qlte",
+      "releaseDate": "2018-03-02",
+      "discontinued": true,
+      "osUpdatesUntil": "2021-03-01",
+      "securityUpdatesUntil": "2021-03-01",
+      "osUpdatePolicy": "Updates ended",
+      "launchPriceUsd": 999,
+      "soc": "Qualcomm Snapdragon 845",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 6,
+      "ramType": "LPDDR4X",
+      "storageGb": 128,
+      "storageType": "UFS 2.1",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.2,
+        "resolution": "1440x2960",
+        "panel": "AMOLED",
+        "refreshHz": 60,
+        "peakNits": 1000,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 12,
+        "ultrawideMp": 12,
+        "telephotoMp": 12,
+        "telephotoZoom": 2,
+        "frontMp": 8,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 3500,
+        "wiredW": 15,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 5",
+        "bluetooth": "5.0",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 205,
+        "thicknessMm": 8.5,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Discontinued and unsupported."
+    },
+    {
+      "id": "samsung-galaxy-note-20-ultra",
+      "brand": "Samsung",
+      "model": "Galaxy Note 20 Ultra",
+      "aliases": [
+        "Galaxy Note 20 Ultra",
+        "SM-N986"
+      ],
+      "codename": "c2q",
+      "releaseDate": "2020-08-28",
+      "discontinued": true,
+      "osUpdatesUntil": "2023-08-01",
+      "securityUpdatesUntil": "2025-08-01",
+      "osUpdatePolicy": "3 years OS + 4 years security (ended)",
+      "launchPriceUsd": 1299,
+      "soc": "Qualcomm Snapdragon 865+",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.9,
+        "resolution": "1440x3088",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1200,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 108,
+        "ultrawideMp": 12,
+        "telephotoMp": 12,
+        "telephotoZoom": 5,
+        "frontMp": 10,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4500,
+        "wiredW": 25,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 208,
+        "thicknessMm": 8.1,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Built-in S Pen; both OS and security updates have ended."
+    },
+    {
+      "id": "samsung-galaxy-z-fold-7",
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold 7",
+      "aliases": [
+        "Galaxy Z Fold 7",
+        "SM-F966"
+      ],
+      "codename": "h7q",
+      "releaseDate": "2025-07-25",
+      "discontinued": false,
+      "osUpdatesUntil": "2032-07-01",
+      "securityUpdatesUntil": "2032-07-01",
+      "osUpdatePolicy": "7 years of OS and security updates",
+      "launchPriceUsd": 1999,
+      "soc": "Qualcomm Snapdragon 8 Elite",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 8.0,
+        "resolution": "1968x2184",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 2600,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 200,
+        "ultrawideMp": 12,
+        "telephotoMp": 10,
+        "telephotoZoom": 3,
+        "frontMp": 10,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4400,
+        "wiredW": 25,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP48",
+        "frame": "Armor Aluminum",
+        "back": "Glass",
+        "weightG": 215,
+        "thicknessMm": 4.2,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Foldable flagship with 7-year support."
+    },
+    {
+      "id": "samsung-galaxy-z-fold-6",
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold 6",
+      "aliases": [
+        "Galaxy Z Fold 6",
+        "SM-F956"
+      ],
+      "codename": "h6q",
+      "releaseDate": "2024-07-24",
+      "discontinued": true,
+      "osUpdatesUntil": "2031-07-01",
+      "securityUpdatesUntil": "2031-07-01",
+      "osUpdatePolicy": "7 years of OS and security updates",
+      "launchPriceUsd": 1899,
+      "soc": "Qualcomm Snapdragon 8 Gen 3",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 7.6,
+        "resolution": "1856x2224",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 2600,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 12,
+        "telephotoMp": 10,
+        "telephotoZoom": 3,
+        "frontMp": 10,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4400,
+        "wiredW": 25,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP48",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 239,
+        "thicknessMm": 5.6,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "samsung-galaxy-z-flip-7",
+      "brand": "Samsung",
+      "model": "Galaxy Z Flip 7",
+      "aliases": [
+        "Galaxy Z Flip 7",
+        "SM-F766"
+      ],
+      "codename": "h7f",
+      "releaseDate": "2025-07-25",
+      "discontinued": false,
+      "osUpdatesUntil": "2032-07-01",
+      "securityUpdatesUntil": "2032-07-01",
+      "osUpdatePolicy": "7 years of OS and security updates",
+      "launchPriceUsd": 1099,
+      "soc": "Samsung Exynos 2500",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.9,
+        "resolution": "1080x2520",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 2600,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 12,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 10,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4300,
+        "wiredW": 25,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP48",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 188,
+        "thicknessMm": 6.5,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "samsung-galaxy-a56-5g",
+      "brand": "Samsung",
+      "model": "Galaxy A56 5G",
+      "aliases": [
+        "Galaxy A56 5G",
+        "SM-A566"
+      ],
+      "codename": "a56q",
+      "releaseDate": "2025-03-26",
+      "discontinued": false,
+      "osUpdatesUntil": "2031-03-01",
+      "securityUpdatesUntil": "2031-03-01",
+      "osUpdatePolicy": "6 years of OS and security updates",
+      "launchPriceUsd": 499,
+      "soc": "Samsung Exynos 1580",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 3.1",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.7,
+        "resolution": "1080x2340",
+        "panel": "Super AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1900,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 12,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 12,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 45,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 6",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP67",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 198,
+        "thicknessMm": 8.5,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "samsung-galaxy-a55-5g",
+      "brand": "Samsung",
+      "model": "Galaxy A55 5G",
+      "aliases": [
+        "Galaxy A55 5G",
+        "SM-A556"
+      ],
+      "codename": "a55q",
+      "releaseDate": "2024-03-11",
+      "discontinued": true,
+      "osUpdatesUntil": "2030-03-01",
+      "securityUpdatesUntil": "2030-03-01",
+      "osUpdatePolicy": "5 years of OS and security updates",
+      "launchPriceUsd": 479,
+      "soc": "Samsung Exynos 1480",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.6,
+        "resolution": "1080x2340",
+        "panel": "Super AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1000,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 12,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 32,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 25,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 6",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP67",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 213,
+        "thicknessMm": 8.5,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "samsung-galaxy-a54-5g",
+      "brand": "Samsung",
+      "model": "Galaxy A54 5G",
+      "aliases": [
+        "Galaxy A54 5G",
+        "SM-A546"
+      ],
+      "codename": "a54q",
+      "releaseDate": "2023-03-15",
+      "discontinued": true,
+      "osUpdatesUntil": "2027-03-01",
+      "securityUpdatesUntil": "2028-03-01",
+      "osUpdatePolicy": "4 years OS + 5 years security",
+      "launchPriceUsd": 449,
+      "soc": "Samsung Exynos 1380",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 6,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.4,
+        "resolution": "1080x2340",
+        "panel": "Super AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1000,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 12,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 32,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 25,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 6",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP67",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 202,
+        "thicknessMm": 8.5,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "samsung-galaxy-a15-5g",
+      "brand": "Samsung",
+      "model": "Galaxy A15 5G",
+      "aliases": [
+        "Galaxy A15 5G",
+        "SM-A156"
+      ],
+      "codename": "a15q",
+      "releaseDate": "2023-12-11",
+      "discontinued": true,
+      "osUpdatesUntil": "2027-12-01",
+      "securityUpdatesUntil": "2028-12-01",
+      "osUpdatePolicy": "4 years OS + 5 years security",
+      "launchPriceUsd": 249,
+      "soc": "MediaTek Dimensity 6100+",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 4,
+      "ramType": "LPDDR4X",
+      "storageGb": 128,
+      "storageType": "UFS 2.2",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.5,
+        "resolution": "1080x2340",
+        "panel": "Super AMOLED",
+        "refreshHz": 60,
+        "peakNits": 800,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 5,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 13,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 25,
+        "wirelessW": 0,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 5",
+        "bluetooth": "5.3",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP54",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 200,
+        "thicknessMm": 8.4,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "fingerprint"
+      ],
+      "notes": "Budget 5G option with a 4-year OS window."
+    },
+    {
+      "id": "samsung-galaxy-a14-5g",
+      "brand": "Samsung",
+      "model": "Galaxy A14 5G",
+      "aliases": [
+        "Galaxy A14 5G",
+        "SM-A146"
+      ],
+      "codename": "a14q",
+      "releaseDate": "2023-01-17",
+      "discontinued": true,
+      "osUpdatesUntil": "2026-01-01",
+      "securityUpdatesUntil": "2027-01-01",
+      "osUpdatePolicy": "3 years OS + 4 years security",
+      "launchPriceUsd": 249,
+      "soc": "MediaTek Dimensity 700",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 4,
+      "ramType": "LPDDR4X",
+      "storageGb": 64,
+      "storageType": "UFS 2.2",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.6,
+        "resolution": "1080x2408",
+        "panel": "PLS LCD",
+        "refreshHz": 90,
+        "peakNits": 600,
+        "hdr": false,
+        "protection": "Gorilla Glass 5"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 2,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 13,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 15,
+        "wirelessW": 0,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 5",
+        "bluetooth": "5.2",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 204,
+        "thicknessMm": 8.1,
+        "biometrics": "Side fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "oneplus-15",
+      "brand": "OnePlus",
+      "model": "OnePlus 15",
+      "aliases": [
+        "OnePlus 15",
+        "CPH2769",
+        "CPH2781"
+      ],
+      "codename": "blade",
+      "releaseDate": "2025-10-27",
+      "discontinued": false,
+      "osUpdatesUntil": "2030-10-01",
+      "securityUpdatesUntil": "2032-10-01",
+      "osUpdatePolicy": "4 years OS + 6 years security",
+      "launchPriceUsd": 899,
+      "soc": "Qualcomm Snapdragon 8 Elite Gen 5",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.78,
+        "resolution": "1272x2772",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1800,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 50,
+        "telephotoMp": 50,
+        "telephotoZoom": 3,
+        "frontMp": 32,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 7300,
+        "wiredW": 120,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 211,
+        "thicknessMm": 8.1,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Large battery and fast charging flagship."
+    },
+    {
+      "id": "oneplus-13",
+      "brand": "OnePlus",
+      "model": "OnePlus 13",
+      "aliases": [
+        "OnePlus 13",
+        "CPH2655",
+        "CPH2699"
+      ],
+      "codename": "sunset",
+      "releaseDate": "2025-01-07",
+      "discontinued": true,
+      "osUpdatesUntil": "2030-01-01",
+      "securityUpdatesUntil": "2032-01-01",
+      "osUpdatePolicy": "4 years OS + 6 years security",
+      "launchPriceUsd": 899,
+      "soc": "Qualcomm Snapdragon 8 Elite",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.82,
+        "resolution": "1440x3168",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 4500,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 50,
+        "telephotoMp": 50,
+        "telephotoZoom": 3,
+        "frontMp": 32,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 6000,
+        "wiredW": 100,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 210,
+        "thicknessMm": 8.5,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "oneplus-13r",
+      "brand": "OnePlus",
+      "model": "OnePlus 13R",
+      "aliases": [
+        "OnePlus 13R",
+        "CPH2691"
+      ],
+      "codename": "blade",
+      "releaseDate": "2025-01-07",
+      "discontinued": true,
+      "osUpdatesUntil": "2029-01-01",
+      "securityUpdatesUntil": "2031-01-01",
+      "osUpdatePolicy": "4 years OS + 6 years security",
+      "launchPriceUsd": 599,
+      "soc": "Qualcomm Snapdragon 8 Gen 3",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.78,
+        "resolution": "1264x2780",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 4500,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 8,
+        "telephotoMp": 50,
+        "telephotoZoom": 2,
+        "frontMp": 16,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 6000,
+        "wiredW": 80,
+        "wirelessW": 0,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 206,
+        "thicknessMm": 8.0,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "oneplus-12",
+      "brand": "OnePlus",
+      "model": "OnePlus 12",
+      "aliases": [
+        "OnePlus 12",
+        "CPH2583",
+        "CPH2647"
+      ],
+      "codename": "waffle",
+      "releaseDate": "2023-12-11",
+      "discontinued": true,
+      "osUpdatesUntil": "2028-12-01",
+      "securityUpdatesUntil": "2030-12-01",
+      "osUpdatePolicy": "4 years OS + 5 years security",
+      "launchPriceUsd": 799,
+      "soc": "Qualcomm Snapdragon 8 Gen 3",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.82,
+        "resolution": "1440x3168",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 4500,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 48,
+        "telephotoMp": 64,
+        "telephotoZoom": 3,
+        "frontMp": 32,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5400,
+        "wiredW": 100,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 220,
+        "thicknessMm": 8.7,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "oneplus-12r",
+      "brand": "OnePlus",
+      "model": "OnePlus 12R",
+      "aliases": [
+        "OnePlus 12R",
+        "CPH2601"
+      ],
+      "codename": "aurora",
+      "releaseDate": "2024-01-30",
+      "discontinued": true,
+      "osUpdatesUntil": "2028-01-01",
+      "securityUpdatesUntil": "2030-01-01",
+      "osUpdatePolicy": "3 years OS + 4 years security",
+      "launchPriceUsd": 499,
+      "soc": "Qualcomm Snapdragon 8 Gen 2",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.78,
+        "resolution": "1264x2780",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 4500,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 8,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 16,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5500,
+        "wiredW": 100,
+        "wirelessW": 0,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 207,
+        "thicknessMm": 8.8,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "oneplus-11",
+      "brand": "OnePlus",
+      "model": "OnePlus 11",
+      "aliases": [
+        "OnePlus 11",
+        "CPH2451",
+        "CPH2509"
+      ],
+      "codename": "salami",
+      "releaseDate": "2023-01-17",
+      "discontinued": true,
+      "osUpdatesUntil": "2027-01-01",
+      "securityUpdatesUntil": "2028-01-01",
+      "osUpdatePolicy": "4 years OS + 5 years security",
+      "launchPriceUsd": 699,
+      "soc": "Qualcomm Snapdragon 8 Gen 2",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.7,
+        "resolution": "1440x3216",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1300,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 48,
+        "telephotoMp": 32,
+        "telephotoZoom": 2,
+        "frontMp": 16,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 100,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 205,
+        "thicknessMm": 8.5,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "oneplus-10-pro",
+      "brand": "OnePlus",
+      "model": "OnePlus 10 Pro",
+      "aliases": [
+        "OnePlus 10 Pro",
+        "NE2210",
+        "NE2213"
+      ],
+      "codename": "lime",
+      "releaseDate": "2022-01-13",
+      "discontinued": true,
+      "osUpdatesUntil": "2026-01-01",
+      "securityUpdatesUntil": "2027-01-01",
+      "osUpdatePolicy": "3 years OS + 4 years security",
+      "launchPriceUsd": 899,
+      "soc": "Qualcomm Snapdragon 8 Gen 1",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.7,
+        "resolution": "1440x3216",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1300,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 48,
+        "ultrawideMp": 50,
+        "telephotoMp": 8,
+        "telephotoZoom": 3,
+        "frontMp": 32,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 80,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 200,
+        "thicknessMm": 8.9,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "oneplus-9-pro",
+      "brand": "OnePlus",
+      "model": "OnePlus 9 Pro",
+      "aliases": [
+        "OnePlus 9 Pro",
+        "LE2120",
+        "LE2125"
+      ],
+      "codename": "ladder",
+      "releaseDate": "2021-03-31",
+      "discontinued": true,
+      "osUpdatesUntil": "2024-03-01",
+      "securityUpdatesUntil": "2025-03-01",
+      "osUpdatePolicy": "3 years OS + 4 years security (ended)",
+      "launchPriceUsd": 969,
+      "soc": "Qualcomm Snapdragon 888",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.7,
+        "resolution": "1440x3216",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1300,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 48,
+        "ultrawideMp": 50,
+        "telephotoMp": 8,
+        "telephotoZoom": 3,
+        "frontMp": 16,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4500,
+        "wiredW": 65,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 197,
+        "thicknessMm": 8.7,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Security updates ended."
+    },
+    {
+      "id": "oneplus-8t",
+      "brand": "OnePlus",
+      "model": "OnePlus 8T",
+      "aliases": [
+        "OnePlus 8T",
+        "KB2001",
+        "KB2005"
+      ],
+      "codename": "kebab",
+      "releaseDate": "2020-10-15",
+      "discontinued": true,
+      "osUpdatesUntil": "2023-10-01",
+      "securityUpdatesUntil": "2024-10-01",
+      "osUpdatePolicy": "Updates ended",
+      "launchPriceUsd": 749,
+      "soc": "Qualcomm Snapdragon 865",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR4X",
+      "storageGb": 128,
+      "storageType": "UFS 3.1",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.55,
+        "resolution": "1080x2400",
+        "panel": "AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1100,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 48,
+        "ultrawideMp": 16,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 16,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4500,
+        "wiredW": 65,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 188,
+        "thicknessMm": 8.4,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "oneplus-7t",
+      "brand": "OnePlus",
+      "model": "OnePlus 7T",
+      "aliases": [
+        "OnePlus 7T",
+        "HD1901",
+        "HD1903"
+      ],
+      "codename": "hotdogb",
+      "releaseDate": "2019-10-15",
+      "discontinued": true,
+      "osUpdatesUntil": "2022-10-01",
+      "securityUpdatesUntil": "2022-10-01",
+      "osUpdatePolicy": "Updates ended",
+      "launchPriceUsd": 599,
+      "soc": "Qualcomm Snapdragon 855+",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR4X",
+      "storageGb": 128,
+      "storageType": "UFS 3.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.55,
+        "resolution": "1080x2400",
+        "panel": "AMOLED",
+        "refreshHz": 90,
+        "peakNits": 1000,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 48,
+        "ultrawideMp": 16,
+        "telephotoMp": 12,
+        "telephotoZoom": 2,
+        "frontMp": 16,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 3800,
+        "wiredW": 30,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 5",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 190,
+        "thicknessMm": 8.1,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Legacy flagship; discontinued and unsupported."
+    },
+    {
+      "id": "xiaomi-15-ultra",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 15 Ultra",
+      "aliases": [
+        "Xiaomi 15 Ultra",
+        "25010PN30G"
+      ],
+      "codename": "haotian",
+      "releaseDate": "2025-03-02",
+      "discontinued": false,
+      "osUpdatesUntil": "2030-03-01",
+      "securityUpdatesUntil": "2032-03-01",
+      "osUpdatePolicy": "5 years OS + 7 years security",
+      "launchPriceUsd": 1499,
+      "soc": "Qualcomm Snapdragon 8 Elite",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 16,
+      "ramType": "LPDDR5X",
+      "storageGb": 512,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.73,
+        "resolution": "1440x3200",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 3200,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 50,
+        "telephotoMp": 200,
+        "telephotoZoom": 4.3,
+        "frontMp": 32,
+        "video": "8K/30, 4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5410,
+        "wiredW": 90,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": true
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 226,
+        "thicknessMm": 9.3,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Leica-tuned camera system with a 200 MP periscope telephoto."
+    },
+    {
+      "id": "xiaomi-15",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 15",
+      "aliases": [
+        "Xiaomi 15",
+        "24129PN74G"
+      ],
+      "codename": "dada",
+      "releaseDate": "2024-10-29",
+      "discontinued": true,
+      "osUpdatesUntil": "2029-10-01",
+      "securityUpdatesUntil": "2031-10-01",
+      "osUpdatePolicy": "5 years OS + 7 years security",
+      "launchPriceUsd": 899,
+      "soc": "Qualcomm Snapdragon 8 Elite",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.36,
+        "resolution": "1200x2670",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 3200,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 50,
+        "telephotoMp": 50,
+        "telephotoZoom": 3,
+        "frontMp": 32,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5240,
+        "wiredW": 90,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 191,
+        "thicknessMm": 8.1,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "xiaomi-14-ultra",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 14 Ultra",
+      "aliases": [
+        "Xiaomi 14 Ultra",
+        "24030PN60G"
+      ],
+      "codename": "aurora",
+      "releaseDate": "2024-02-22",
+      "discontinued": true,
+      "osUpdatesUntil": "2029-02-01",
+      "securityUpdatesUntil": "2031-02-01",
+      "osUpdatePolicy": "5 years OS + 7 years security",
+      "launchPriceUsd": 1499,
+      "soc": "Qualcomm Snapdragon 8 Gen 3",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 16,
+      "ramType": "LPDDR5X",
+      "storageGb": 512,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.73,
+        "resolution": "1440x3200",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 3000,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 50,
+        "telephotoMp": 50,
+        "telephotoZoom": 5,
+        "frontMp": 32,
+        "video": "8K/30, 4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 90,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": true
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 224,
+        "thicknessMm": 9.2,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "xiaomi-13t-pro",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 13T Pro",
+      "aliases": [
+        "Xiaomi 13T Pro",
+        "23078PND5G"
+      ],
+      "codename": "corot",
+      "releaseDate": "2023-09-26",
+      "discontinued": true,
+      "osUpdatesUntil": "2027-09-01",
+      "securityUpdatesUntil": "2028-09-01",
+      "osUpdatePolicy": "4 years OS + 5 years security",
+      "launchPriceUsd": 799,
+      "soc": "MediaTek Dimensity 9200+",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.67,
+        "resolution": "1440x2712",
+        "panel": "AMOLED",
+        "refreshHz": 144,
+        "peakNits": 2600,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 12,
+        "telephotoMp": 50,
+        "telephotoZoom": 2,
+        "frontMp": 20,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 120,
+        "wirelessW": 0,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 206,
+        "thicknessMm": 8.5,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "redmi-note-14-pro-plus-5g",
+      "brand": "Xiaomi",
+      "model": "Redmi Note 14 Pro+ 5G",
+      "aliases": [
+        "Redmi Note 14 Pro+ 5G",
+        "24115RA8EG"
+      ],
+      "codename": "sapphire",
+      "releaseDate": "2025-01-08",
+      "discontinued": false,
+      "osUpdatesUntil": "2029-01-01",
+      "securityUpdatesUntil": "2031-01-01",
+      "osUpdatePolicy": "4 years OS + 6 years security",
+      "launchPriceUsd": 399,
+      "soc": "Qualcomm Snapdragon 7s Gen 3",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.67,
+        "resolution": "1220x2712",
+        "panel": "AMOLED",
+        "refreshHz": 120,
+        "peakNits": 3000,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 8,
+        "telephotoMp": 50,
+        "telephotoZoom": 2.5,
+        "frontMp": 20,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5110,
+        "wiredW": 90,
+        "wirelessW": 0,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 205,
+        "thicknessMm": 8.5,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "redmi-note-13-pro-5g",
+      "brand": "Xiaomi",
+      "model": "Redmi Note 13 Pro 5G",
+      "aliases": [
+        "Redmi Note 13 Pro 5G",
+        "2312DRA50G"
+      ],
+      "codename": "garnet",
+      "releaseDate": "2024-01-15",
+      "discontinued": true,
+      "osUpdatesUntil": "2027-01-01",
+      "securityUpdatesUntil": "2028-01-01",
+      "osUpdatePolicy": "3 years OS + 4 years security",
+      "launchPriceUsd": 349,
+      "soc": "Qualcomm Snapdragon 7 Gen 1",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.67,
+        "resolution": "1220x2712",
+        "panel": "AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1800,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 200,
+        "ultrawideMp": 8,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 16,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5100,
+        "wiredW": 67,
+        "wirelessW": 0,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP54",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 187,
+        "thicknessMm": 8.5,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "redmi-note-12-5g",
+      "brand": "Xiaomi",
+      "model": "Redmi Note 12 5G",
+      "aliases": [
+        "Redmi Note 12 5G",
+        "2211133G"
+      ],
+      "codename": "tapas",
+      "releaseDate": "2023-03-31",
+      "discontinued": true,
+      "osUpdatesUntil": "2026-03-01",
+      "securityUpdatesUntil": "2027-03-01",
+      "osUpdatePolicy": "3 years OS + 4 years security",
+      "launchPriceUsd": 249,
+      "soc": "Qualcomm Snapdragon 4 Gen 1",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 4,
+      "ramType": "LPDDR4X",
+      "storageGb": 128,
+      "storageType": "UFS 2.2",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.67,
+        "resolution": "1080x2400",
+        "panel": "AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1200,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 8,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 13,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 33,
+        "wirelessW": 0,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 5",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP54",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 188,
+        "thicknessMm": 8.0,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "poco-x7-pro",
+      "brand": "Xiaomi",
+      "model": "POCO X7 Pro",
+      "aliases": [
+        "POCO X7 Pro",
+        "2411DRAK0G"
+      ],
+      "codename": "sodium",
+      "releaseDate": "2025-01-09",
+      "discontinued": false,
+      "osUpdatesUntil": "2029-01-01",
+      "securityUpdatesUntil": "2031-01-01",
+      "osUpdatePolicy": "4 years OS + 6 years security",
+      "launchPriceUsd": 349,
+      "soc": "MediaTek Dimensity 8400 Ultra",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.67,
+        "resolution": "1220x2712",
+        "panel": "AMOLED",
+        "refreshHz": 120,
+        "peakNits": 3200,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 8,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 20,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 6000,
+        "wiredW": 90,
+        "wirelessW": 0,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 195,
+        "thicknessMm": 8.5,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "poco-f6",
+      "brand": "Xiaomi",
+      "model": "POCO F6",
+      "aliases": [
+        "POCO F6",
+        "24069PC21G"
+      ],
+      "codename": "peridot",
+      "releaseDate": "2024-05-23",
+      "discontinued": true,
+      "osUpdatesUntil": "2028-05-01",
+      "securityUpdatesUntil": "2030-05-01",
+      "osUpdatePolicy": "4 years OS + 6 years security",
+      "launchPriceUsd": 379,
+      "soc": "Qualcomm Snapdragon 8s Gen 3",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.67,
+        "resolution": "1220x2712",
+        "panel": "AMOLED",
+        "refreshHz": 120,
+        "peakNits": 2400,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 8,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 20,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 90,
+        "wirelessW": 0,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP64",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 179,
+        "thicknessMm": 8.5,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "nothing-phone-3",
+      "brand": "Nothing",
+      "model": "Nothing Phone (3)",
+      "aliases": [
+        "Nothing Phone (3)",
+        "A059"
+      ],
+      "codename": "spacewar",
+      "releaseDate": "2025-07-01",
+      "discontinued": false,
+      "osUpdatesUntil": "2031-07-01",
+      "securityUpdatesUntil": "2033-07-01",
+      "osUpdatePolicy": "5 years OS + 7 years security",
+      "launchPriceUsd": 799,
+      "soc": "Qualcomm Snapdragon 8s Gen 4",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.7,
+        "resolution": "1280x2800",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 4500,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 50,
+        "telephotoMp": 50,
+        "telephotoZoom": 3,
+        "frontMp": 50,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5150,
+        "wiredW": 65,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 201,
+        "thicknessMm": 8.4,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Glyph Interface, transparent design and long support promise."
+    },
+    {
+      "id": "nothing-phone-2",
+      "brand": "Nothing",
+      "model": "Nothing Phone (2)",
+      "aliases": [
+        "Nothing Phone (2)",
+        "A065"
+      ],
+      "codename": "pong",
+      "releaseDate": "2023-07-17",
+      "discontinued": true,
+      "osUpdatesUntil": "2028-07-01",
+      "securityUpdatesUntil": "2030-07-01",
+      "osUpdatePolicy": "5 years OS + 7 years security",
+      "launchPriceUsd": 599,
+      "soc": "Qualcomm Snapdragon 8+ Gen 1",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.7,
+        "resolution": "1080x2412",
+        "panel": "LTPO OLED",
+        "refreshHz": 120,
+        "peakNits": 1600,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 50,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 16,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4700,
+        "wiredW": 45,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 201,
+        "thicknessMm": 8.6,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "nothing-phone-2a",
+      "brand": "Nothing",
+      "model": "Nothing Phone (2a)",
+      "aliases": [
+        "Nothing Phone (2a)",
+        "A142"
+      ],
+      "codename": "asteroids",
+      "releaseDate": "2024-03-26",
+      "discontinued": true,
+      "osUpdatesUntil": "2028-03-01",
+      "securityUpdatesUntil": "2030-03-01",
+      "osUpdatePolicy": "4 years OS + 6 years security",
+      "launchPriceUsd": 349,
+      "soc": "MediaTek Dimensity 7200 Pro",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.7,
+        "resolution": "1080x2412",
+        "panel": "AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1300,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 50,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 32,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 45,
+        "wirelessW": 0,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP54",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 190,
+        "thicknessMm": 8.6,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "nothing-phone-1",
+      "brand": "Nothing",
+      "model": "Nothing Phone (1)",
+      "aliases": [
+        "Nothing Phone (1)",
+        "A015"
+      ],
+      "codename": "swan",
+      "releaseDate": "2022-07-21",
+      "discontinued": true,
+      "osUpdatesUntil": "2026-07-01",
+      "securityUpdatesUntil": "2028-07-01",
+      "osUpdatePolicy": "4 years OS + 6 years security",
+      "launchPriceUsd": 399,
+      "soc": "Qualcomm Snapdragon 778G+",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR5",
+      "storageGb": 128,
+      "storageType": "UFS 3.1",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.55,
+        "resolution": "1080x2400",
+        "panel": "OLED",
+        "refreshHz": 120,
+        "peakNits": 1200,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 50,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 16,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4500,
+        "wiredW": 33,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 194,
+        "thicknessMm": 8.3,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "motorola-edge-50-ultra",
+      "brand": "Motorola",
+      "model": "Moto Edge 50 Ultra",
+      "aliases": [
+        "Moto Edge 50 Ultra",
+        "PB3J0008IN"
+      ],
+      "codename": "ohana",
+      "releaseDate": "2024-05-16",
+      "discontinued": true,
+      "osUpdatesUntil": "2027-05-01",
+      "securityUpdatesUntil": "2029-05-01",
+      "osUpdatePolicy": "3 years OS + 5 years security",
+      "launchPriceUsd": 799,
+      "soc": "Qualcomm Snapdragon 8s Gen 3",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 512,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.7,
+        "resolution": "1220x2712",
+        "panel": "LTPO OLED",
+        "refreshHz": 144,
+        "peakNits": 2500,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 50,
+        "telephotoMp": 64,
+        "telephotoZoom": 3,
+        "frontMp": 50,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4500,
+        "wiredW": 125,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 197,
+        "thicknessMm": 8.1,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "motorola-moto-g-power-5g-2025",
+      "brand": "Motorola",
+      "model": "Moto G Power 5G (2025)",
+      "aliases": [
+        "Moto G Power 5G (2025)",
+        "PB2Y0002US"
+      ],
+      "codename": "towaco",
+      "releaseDate": "2025-03-13",
+      "discontinued": false,
+      "osUpdatesUntil": "2028-03-01",
+      "securityUpdatesUntil": "2030-03-01",
+      "osUpdatePolicy": "3 years OS + 5 years security",
+      "launchPriceUsd": 299,
+      "soc": "MediaTek Dimensity 6300",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR4X",
+      "storageGb": 128,
+      "storageType": "UFS 2.2",
+      "expandableStorage": true,
+      "display": {
+        "sizeInches": 6.8,
+        "resolution": "1080x2388",
+        "panel": "LCD",
+        "refreshHz": 120,
+        "peakNits": 800,
+        "hdr": false,
+        "protection": "Gorilla Glass 5"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 8,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 16,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 30,
+        "wirelessW": 15,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 5",
+        "bluetooth": "5.3",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP69",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 202,
+        "thicknessMm": 8.4,
+        "biometrics": "Side fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "fingerprint"
+      ],
+      "notes": "Budget battery champion with IP69 and microSD."
+    },
+    {
+      "id": "motorola-moto-g84",
+      "brand": "Motorola",
+      "model": "Moto G84",
+      "aliases": [
+        "Moto G84",
+        "PB0S0004IN"
+      ],
+      "codename": "como",
+      "releaseDate": "2023-09-14",
+      "discontinued": true,
+      "osUpdatesUntil": "2026-09-01",
+      "securityUpdatesUntil": "2027-09-01",
+      "osUpdatePolicy": "2 years OS + 3 years security",
+      "launchPriceUsd": 249,
+      "soc": "Qualcomm Snapdragon 695",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 8,
+      "ramType": "LPDDR4X",
+      "storageGb": 256,
+      "storageType": "UFS 2.2",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.5,
+        "resolution": "1080x2400",
+        "panel": "LTPO OLED",
+        "refreshHz": 120,
+        "peakNits": 700,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 8,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 16,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 33,
+        "wirelessW": 0,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 5",
+        "bluetooth": "5.1",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP54",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 169,
+        "thicknessMm": 7.8,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "realme-gt-7-pro",
+      "brand": "Realme",
+      "model": "Realme GT 7 Pro",
+      "aliases": [
+        "Realme GT 7 Pro",
+        "RMX5010"
+      ],
+      "codename": "race",
+      "releaseDate": "2024-11-26",
+      "discontinued": true,
+      "osUpdatesUntil": "2028-11-01",
+      "securityUpdatesUntil": "2030-11-01",
+      "osUpdatePolicy": "4 years OS + 6 years security",
+      "launchPriceUsd": 699,
+      "soc": "Qualcomm Snapdragon 8 Elite",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.78,
+        "resolution": "1264x2780",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 2000,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 8,
+        "telephotoMp": 50,
+        "telephotoZoom": 3,
+        "frontMp": 16,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5800,
+        "wiredW": 120,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": true
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 200,
+        "thicknessMm": 8.3,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "asus-zenfone-12-ultra",
+      "brand": "ASUS",
+      "model": "Zenfone 12 Ultra",
+      "aliases": [
+        "Zenfone 12 Ultra",
+        "AI2501"
+      ],
+      "codename": "zenfone12",
+      "releaseDate": "2025-02-06",
+      "discontinued": false,
+      "osUpdatesUntil": "2029-02-01",
+      "securityUpdatesUntil": "2031-02-01",
+      "osUpdatePolicy": "4 years OS + 6 years security",
+      "launchPriceUsd": 899,
+      "soc": "Qualcomm Snapdragon 8 Elite",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.78,
+        "resolution": "1080x2400",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 144,
+        "peakNits": 2500,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 13,
+        "telephotoMp": 32,
+        "telephotoZoom": 3,
+        "frontMp": 32,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5500,
+        "wiredW": 65,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 220,
+        "thicknessMm": 8.9,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "asus-rog-phone-9-pro",
+      "brand": "ASUS",
+      "model": "ROG Phone 9 Pro",
+      "aliases": [
+        "ROG Phone 9 Pro",
+        "AI2401"
+      ],
+      "codename": "rog9",
+      "releaseDate": "2024-11-19",
+      "discontinued": true,
+      "osUpdatesUntil": "2028-11-01",
+      "securityUpdatesUntil": "2030-11-01",
+      "osUpdatePolicy": "4 years OS + 6 years security",
+      "launchPriceUsd": 1199,
+      "soc": "Qualcomm Snapdragon 8 Elite",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 16,
+      "ramType": "LPDDR5X",
+      "storageGb": 512,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.78,
+        "resolution": "1080x2400",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 185,
+        "peakNits": 2500,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 13,
+        "telephotoMp": 32,
+        "telephotoZoom": 3,
+        "frontMp": 32,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5800,
+        "wiredW": 65,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 227,
+        "thicknessMm": 8.9,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Gaming flagship with 185 Hz display and AirTriggers."
+    },
+    {
+      "id": "sony-xperia-1-vii",
+      "brand": "Sony",
+      "model": "Xperia 1 VII",
+      "aliases": [
+        "Xperia 1 VII",
+        "XQ-FS54"
+      ],
+      "codename": "kintsugi",
+      "releaseDate": "2025-05-15",
+      "discontinued": false,
+      "osUpdatesUntil": "2029-05-01",
+      "securityUpdatesUntil": "2031-05-01",
+      "osUpdatePolicy": "4 years OS + 6 years security",
+      "launchPriceUsd": 1499,
+      "soc": "Qualcomm Snapdragon 8 Elite",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": true,
+      "display": {
+        "sizeInches": 6.5,
+        "resolution": "1080x2340",
+        "panel": "LTPO OLED",
+        "refreshHz": 120,
+        "peakNits": 1500,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 48,
+        "ultrawideMp": 48,
+        "telephotoMp": 48,
+        "telephotoZoom": 5,
+        "frontMp": 12,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 30,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 192,
+        "thicknessMm": 8.2,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "4K-capable display, headphone jack, microSD and compact flagship ergonomics."
+    },
+    {
+      "id": "sony-xperia-1-vi",
+      "brand": "Sony",
+      "model": "Xperia 1 VI",
+      "aliases": [
+        "Xperia 1 VI",
+        "XQ-EC54"
+      ],
+      "codename": "kirin",
+      "releaseDate": "2024-05-17",
+      "discontinued": true,
+      "osUpdatesUntil": "2028-05-01",
+      "securityUpdatesUntil": "2030-05-01",
+      "osUpdatePolicy": "4 years OS + 6 years security",
+      "launchPriceUsd": 1399,
+      "soc": "Qualcomm Snapdragon 8 Gen 3",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": true,
+      "display": {
+        "sizeInches": 6.5,
+        "resolution": "1080x2340",
+        "panel": "LTPO OLED",
+        "refreshHz": 120,
+        "peakNits": 1300,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 48,
+        "ultrawideMp": 12,
+        "telephotoMp": 12,
+        "telephotoZoom": 3.5,
+        "frontMp": 12,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 30,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 192,
+        "thicknessMm": 8.2,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "honor-magic-7-pro",
+      "brand": "Honor",
+      "model": "Magic 7 Pro",
+      "aliases": [
+        "Magic 7 Pro",
+        "PTP-N49"
+      ],
+      "codename": "glyph",
+      "releaseDate": "2024-10-30",
+      "discontinued": true,
+      "osUpdatesUntil": "2029-10-01",
+      "securityUpdatesUntil": "2031-10-01",
+      "osUpdatePolicy": "5 years OS + 7 years security",
+      "launchPriceUsd": 1099,
+      "soc": "Qualcomm Snapdragon 8 Elite",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.8,
+        "resolution": "1280x2800",
+        "panel": "LTPO OLED",
+        "refreshHz": 120,
+        "peakNits": 5000,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 50,
+        "telephotoMp": 200,
+        "telephotoZoom": 3,
+        "frontMp": 50,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5850,
+        "wiredW": 100,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": true
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 223,
+        "thicknessMm": 8.8,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "oppo-find-x8-pro",
+      "brand": "Oppo",
+      "model": "Find X8 Pro",
+      "aliases": [
+        "Find X8 Pro",
+        "CPH2659"
+      ],
+      "codename": "pearl",
+      "releaseDate": "2024-11-21",
+      "discontinued": true,
+      "osUpdatesUntil": "2028-11-01",
+      "securityUpdatesUntil": "2030-11-01",
+      "osUpdatePolicy": "4 years OS + 6 years security",
+      "launchPriceUsd": 1099,
+      "soc": "MediaTek Dimensity 9400",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.78,
+        "resolution": "1264x2780",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 4500,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 50,
+        "telephotoMp": 50,
+        "telephotoZoom": 6,
+        "frontMp": 32,
+        "video": "4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5910,
+        "wiredW": 80,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": true
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 215,
+        "thicknessMm": 8.2,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "vivo-x200-pro",
+      "brand": "vivo",
+      "model": "X200 Pro",
+      "aliases": [
+        "X200 Pro",
+        "V2405A"
+      ],
+      "codename": "titan",
+      "releaseDate": "2024-10-14",
+      "discontinued": true,
+      "osUpdatesUntil": "2028-10-01",
+      "securityUpdatesUntil": "2030-10-01",
+      "osUpdatePolicy": "4 years OS + 6 years security",
+      "launchPriceUsd": 1099,
+      "soc": "MediaTek Dimensity 9400",
+      "cpu": "",
+      "gpu": "",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.78,
+        "resolution": "1260x2800",
+        "panel": "LTPO AMOLED",
+        "refreshHz": 120,
+        "peakNits": 4500,
+        "hdr": true,
+        "protection": "Gorilla Glass Victus 2"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 50,
+        "telephotoMp": 200,
+        "telephotoZoom": 3.7,
+        "frontMp": 32,
+        "video": "8K/30, 4K/60",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 6000,
+        "wiredW": 90,
+        "wirelessW": 15,
+        "reverseWirelessW": 5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": true
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 223,
+        "thicknessMm": 8.2,
+        "biometrics": "Under-display fingerprint"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "light",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": ""
+    }
+  ]
+}

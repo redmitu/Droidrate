@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="sharedpref" path="droidrate_settings.xml" />
+    <include domain="file" path="catalog_devices.json" />
+    <include domain="file" path="catalog_soc_tiers.json" />
+</full-backup-content>

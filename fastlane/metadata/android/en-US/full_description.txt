@@ -1,0 +1,14 @@
+Droidrate gives your Android phone an honest, transparent score from 0.0 to 10.0.
+
+It combines live hardware readings from Android with an online device specification catalog to score every major component: processor, GPU, RAM, storage, display, cameras, battery, charging, connectivity, build quality and sensors — plus crucial lifecycle facts: whether the phone is discontinued, still receiving OS upgrades, and still receiving security patches.
+
+What you get:
+• Overall score out of 10.0 with a clear hardware-vs-support breakdown
+• 10 weighted categories and 35–42 individually rated options with explanations
+• Explicit warnings when security or OS updates have ended
+• Search and rate any of 77+ devices, or compare them side by side with your phone
+• Works offline with a bundled catalog; refreshes online automatically
+• Material 3 design, dark/light themes, no ads, no accounts, no analytics
+• Only INTERNET permission — no location, contacts or sensitive data
+
+Scoring is fully open source and documented in docs/SCORING.md. Contributions to the device catalog are welcome!

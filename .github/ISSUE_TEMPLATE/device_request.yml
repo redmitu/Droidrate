@@ -1,0 +1,34 @@
+name: Incorrect device data or request a device
+description: Fix a spec / update status or add a missing phone to the catalog
+title: "[Device] "
+labels: [catalog]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Device brand and model
+      placeholder: e.g. Samsung Galaxy A55 5G
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Build.MODEL / Build.PRODUCT (optional)
+      placeholder: e.g. SM-A556B / a55qxxu
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of request is this?
+      options:
+        - Incorrect specification or update status
+        - Add a missing device
+        - Device is matched to the wrong model
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Correct values and source links
+      description: Official spec sheet or manufacturer support bulletin links are ideal.
+    validations:
+      required: true

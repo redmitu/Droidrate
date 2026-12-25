@@ -1,0 +1,37 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+captures/
+.android/
+.navigation/
+.kotlin/
+kotlin-js-store/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.DS_Store
+
+# Signing / secrets
+*.keystore
+*.jks
+keystore.properties
+*.pepk
+*.pem
+
+# Misc
+.env
+*.log
