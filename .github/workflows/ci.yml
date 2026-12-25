@@ -31,7 +31,7 @@ jobs:
         run: sdkmanager "platforms;android-37.2" "build-tools;37.0.0" "platform-tools"
 
       - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v6
 
       - name: Validate catalog data
         run: python3 tools/validate_catalog.py
