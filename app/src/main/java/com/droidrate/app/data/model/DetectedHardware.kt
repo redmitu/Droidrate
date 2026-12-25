@@ -35,4 +35,5 @@ data class DetectedHardware(
     val sensors: List<String> = emptyList(),
     val featureFlags: List<String> = emptyList(),
     val isEmulator: Boolean = false,
+    val isGenericGsi: Boolean = false,
 )

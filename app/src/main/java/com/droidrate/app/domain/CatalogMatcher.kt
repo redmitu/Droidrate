@@ -137,7 +137,7 @@ object CatalogMatcher {
         if (value.isNullOrBlank()) return null
         val out = value.lowercase()
             .replace(Regex("[^a-z0-9]+"), " ")
-            .replace(Regex("\\b(5g|4g|lte|dual|sim|global|europe|us|unlocked|td|ra|pn|sm|g|s)\\b"), " ")
+            .replace(Regex("\\b(5g|4g|lte|dual|sim|global|international|europe|us|unlocked|td|ra|pn|sm)\\b"), " ")
             .trim()
             .replace(Regex("\\s+"), " ")
         return out.ifBlank { null }

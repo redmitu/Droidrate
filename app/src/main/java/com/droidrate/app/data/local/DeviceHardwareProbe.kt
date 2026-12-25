@@ -94,9 +94,10 @@ object DeviceHardwareProbe {
         val cpuMaxFreqMhz = readCpuMaxFreqMhz()
         val cpuArch = readCpuArch()
 
+        val gsi = isGenericGsi()
         return DetectedHardware(
-            manufacturer = Build.MANUFACTURER.orEmpty(),
-            model = Build.MODEL.orEmpty(),
+            manufacturer = if (gsi) "AOSP / Generic" else Build.MANUFACTURER.orEmpty(),
+            model = if (gsi) "Generic System Image (GSI)" else Build.MODEL.orEmpty(),
             device = Build.DEVICE.orEmpty(),
             product = Build.PRODUCT.orEmpty(),
             hardware = Build.HARDWARE.orEmpty(),
@@ -126,6 +127,7 @@ object DeviceHardwareProbe {
             sensors = sensors,
             featureFlags = features.filter { it.contains("camera", true) || it.contains("usb", true) || it.contains("fingerprint", true) }.take(30),
             isEmulator = isEmulator(),
+            isGenericGsi = gsi,
         )
     }
 
@@ -146,6 +148,22 @@ object DeviceHardwareProbe {
         val hardware = Regex("(?m)^Hardware\\s*:\\s*(.+)$").find(text)?.groupValues?.get(1)?.trim()
         val processor = Regex("(?m)^Processor\\s*:\\s*(.+)$").find(text)?.groupValues?.get(1)?.trim()
         return (hardware ?: processor ?: System.getProperty("os.arch") ?: "").take(120)
+    }
+
+    private fun isGenericGsi(): Boolean {
+        val fingerprint = Build.FINGERPRINT.lowercase(Locale.US)
+        val model = Build.MODEL.lowercase(Locale.US)
+        val product = Build.PRODUCT.lowercase(Locale.US)
+        val brand = Build.BRAND.lowercase(Locale.US)
+        val device = Build.DEVICE.lowercase(Locale.US)
+        val tags = Build.TAGS.lowercase(Locale.US)
+        val genericNames = listOf("trebledroid", "aosp", "phh", "gsi", "mainline", "lineage_gsi", "generic_system")
+        val haystack = listOf(fingerprint, model, product, brand, device)
+        val looksGeneric = haystack.any { value -> genericNames.any { value.contains(it) } }
+        val trebleName = model.contains("treble") || product.contains("treble") || device.contains("treble")
+        val aospClaim = (fingerprint.contains(":userdebug/") || tags.contains("test-keys")) &&
+            (brand in setOf("generic", "mainline", "android") || model == "mainline")
+        return looksGeneric || trebleName || aospClaim
     }
 
     private fun isEmulator(): Boolean {

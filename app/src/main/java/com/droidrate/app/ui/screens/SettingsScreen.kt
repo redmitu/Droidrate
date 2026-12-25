@@ -106,13 +106,22 @@ fun SettingsScreen(
             }
         }
 
-        SectionCard(title = "Appearance") {
+        SectionCard(title = "Appearance", subtitle = "Legacy (Holo) uses the Android 2.0–5.1.1 Holo look.") {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 DarkTheme.entries.forEach { theme ->
                     FilterChip(
                         selected = settings?.darkTheme == theme,
                         onClick = { onThemeChange(theme) },
-                        label = { Text(theme.name.lowercase().replaceFirstChar { it.uppercase() }) },
+                        label = {
+                            Text(
+                                when (theme) {
+                                    DarkTheme.SYSTEM -> "System"
+                                    DarkTheme.LIGHT -> "Light"
+                                    DarkTheme.DARK -> "Dark"
+                                    DarkTheme.LEGACY -> "Legacy (Holo)"
+                                }
+                            )
+                        },
                     )
                 }
             }

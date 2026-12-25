@@ -5708,6 +5708,454 @@
         "fingerprint"
       ],
       "notes": ""
+    },
+    {
+      "id": "motorola-moto-g24-power",
+      "brand": "Motorola",
+      "model": "Moto G24 Power",
+      "aliases": [
+        "Moto G24 Power",
+        "XT2425-1",
+        "XT2425-2",
+        "moto g24 power"
+      ],
+      "codename": "",
+      "releaseDate": "2024-01-30",
+      "discontinued": false,
+      "osUpdatesUntil": null,
+      "securityUpdatesUntil": "2027-01-30",
+      "osUpdatePolicy": "",
+      "launchPriceUsd": null,
+      "soc": "MediaTek Helio G85",
+      "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.7 GHz Cortex-A55)",
+      "gpu": "Mali-G52 MC2",
+      "ramGb": 4,
+      "ramType": "LPDDR4X",
+      "storageGb": 128,
+      "storageType": "eMMC 5.1",
+      "expandableStorage": true,
+      "display": {
+        "sizeInches": 6.56,
+        "resolution": "720x1612",
+        "panel": "IPS LCD",
+        "refreshHz": 90,
+        "peakNits": 537,
+        "hdr": false,
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 0,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 8,
+        "video": "1080p@30",
+        "ois": false
+      },
+      "battery": {
+        "capacityMah": 6000,
+        "wiredW": 30,
+        "wirelessW": 0,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "4G",
+        "wifi": "Wi-Fi 6",
+        "bluetooth": "5.0",
+        "nfc": true,
+        "usb": "USB Type-C 2.0",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP52",
+        "frame": "Plastic",
+        "back": "Plastic",
+        "weightG": 197,
+        "thicknessMm": 9.0,
+        "biometrics": "Fingerprint (side-mounted)"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "compass",
+        "fingerprint"
+      ],
+      "notes": "Budget phone with Helio G85, 6,000 mAh battery and a 90 Hz IPS LCD."
+    },
+    {
+      "id": "motorola-moto-g24",
+      "brand": "Motorola",
+      "model": "Moto G24",
+      "aliases": [
+        "Moto G24",
+        "XT2423-1",
+        "XT2423-3",
+        "moto g24"
+      ],
+      "codename": "",
+      "releaseDate": "2024-02-06",
+      "discontinued": false,
+      "osUpdatesUntil": null,
+      "securityUpdatesUntil": "2027-02-06",
+      "osUpdatePolicy": "1 OS upgrade + 3 years security updates",
+      "launchPriceUsd": 180,
+      "soc": "MediaTek Helio G85",
+      "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.7 GHz Cortex-A55)",
+      "gpu": "Mali-G52 MC2",
+      "ramGb": 4,
+      "ramType": "LPDDR4X",
+      "storageGb": 128,
+      "storageType": "eMMC 5.1",
+      "expandableStorage": true,
+      "display": {
+        "sizeInches": 6.56,
+        "resolution": "720x1612",
+        "panel": "IPS LCD",
+        "refreshHz": 90,
+        "peakNits": 537,
+        "hdr": false,
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 0,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 8,
+        "video": "1080p@30",
+        "ois": false
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 15,
+        "wirelessW": 0,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "4G",
+        "wifi": "Wi-Fi 6",
+        "bluetooth": "5.0",
+        "nfc": true,
+        "usb": "USB Type-C 2.0",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP52",
+        "frame": "Plastic",
+        "back": "Plastic",
+        "weightG": 181,
+        "thicknessMm": 8.0,
+        "biometrics": "Fingerprint (side-mounted)"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "compass",
+        "fingerprint"
+      ],
+      "notes": "Budget 4G phone; Helio G85, 90 Hz IPS LCD, 5000 mAh. Source: GSMArena."
+    },
+    {
+      "id": "motorola-moto-g34-5g",
+      "brand": "Motorola",
+      "model": "Moto G34 5G",
+      "aliases": [
+        "Moto G34 5G",
+        "XT2363-1",
+        "moto g34"
+      ],
+      "codename": "",
+      "releaseDate": "2024-01-09",
+      "discontinued": false,
+      "osUpdatesUntil": null,
+      "securityUpdatesUntil": "2027-01-09",
+      "osUpdatePolicy": "1 OS upgrade + 3 years security updates",
+      "launchPriceUsd": 160,
+      "soc": "Qualcomm Snapdragon 695 5G",
+      "cpu": "Octa-core (2x2.2 GHz Kryo 660 Gold & 6x1.7 GHz Kryo 660 Silver)",
+      "gpu": "Adreno 619",
+      "ramGb": 4,
+      "ramType": "LPDDR4X",
+      "storageGb": 128,
+      "storageType": "UFS 2.2",
+      "expandableStorage": true,
+      "display": {
+        "sizeInches": 6.5,
+        "resolution": "720x1600",
+        "panel": "IPS LCD",
+        "refreshHz": 120,
+        "peakNits": 500,
+        "hdr": false,
+        "protection": "Panda Glass"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 0,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 16,
+        "video": "1080p@30",
+        "ois": false
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 18,
+        "wirelessW": 0,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 5",
+        "bluetooth": "5.1",
+        "nfc": true,
+        "usb": "USB-C 2.0",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP52",
+        "frame": "Plastic",
+        "back": "Plastic",
+        "weightG": 179,
+        "thicknessMm": 8.0,
+        "biometrics": "Fingerprint (side-mounted)"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "compass",
+        "fingerprint"
+      ],
+      "notes": "Entry 5G phone with Snapdragon 695 and 120 Hz display. Source: GSMArena."
+    },
+    {
+      "id": "samsung-galaxy-s24-fe",
+      "brand": "Samsung",
+      "model": "Galaxy S24 FE",
+      "aliases": [
+        "Galaxy S24 FE",
+        "SM-S721B",
+        "SM-S721U",
+        "SM-S721W",
+        "Samsung S24 FE"
+      ],
+      "codename": "r12s",
+      "releaseDate": "2024-10-03",
+      "discontinued": false,
+      "osUpdatesUntil": "2031-10-01",
+      "securityUpdatesUntil": "2031-10-01",
+      "osUpdatePolicy": "7 years OS + security updates",
+      "launchPriceUsd": 649,
+      "soc": "Samsung Exynos 2400e",
+      "cpu": "10-core (1x3.1 GHz + 2x2.9 GHz + 3x2.6 GHz + 4x1.95 GHz)",
+      "gpu": "Xclipse 940",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 128,
+      "storageType": "UFS 3.1",
+      "expandableStorage": false,
+      "display": {
+        "sizeInches": 6.7,
+        "resolution": "1080x2340",
+        "panel": "Dynamic AMOLED 2X",
+        "refreshHz": 120,
+        "peakNits": 1900,
+        "hdr": true,
+        "protection": "Corning Gorilla Glass Victus+"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 12,
+        "telephotoMp": 8,
+        "telephotoZoom": 3.0,
+        "frontMp": 10,
+        "video": "8K/30",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 4700,
+        "wiredW": 25,
+        "wirelessW": 15,
+        "reverseWirelessW": 4.5
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 6E",
+        "bluetooth": "5.3",
+        "nfc": true,
+        "usb": "USB-C 3.2",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP68",
+        "frame": "Aluminum",
+        "back": "Glass",
+        "weightG": 213,
+        "thicknessMm": 8.0,
+        "biometrics": "Fingerprint (under display, optical)"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "Fan Edition flagship with 7-year update policy. Source: GSMArena."
+    },
+    {
+      "id": "samsung-galaxy-a35-5g",
+      "brand": "Samsung",
+      "model": "Galaxy A35 5G",
+      "aliases": [
+        "Galaxy A35 5G",
+        "SM-A356B",
+        "SM-A356E",
+        "SM-A356U",
+        "Samsung A35"
+      ],
+      "codename": "a35x",
+      "releaseDate": "2024-03-15",
+      "discontinued": false,
+      "osUpdatesUntil": "2028-03-01",
+      "securityUpdatesUntil": "2029-03-01",
+      "osUpdatePolicy": "4 OS upgrades + 5 years security updates",
+      "launchPriceUsd": 399,
+      "soc": "Samsung Exynos 1380",
+      "cpu": "Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+      "gpu": "Mali-G68 MP5",
+      "ramGb": 6,
+      "ramType": "LPDDR4X",
+      "storageGb": 128,
+      "storageType": "UFS 2.2",
+      "expandableStorage": true,
+      "display": {
+        "sizeInches": 6.6,
+        "resolution": "1080x2340",
+        "panel": "Super AMOLED",
+        "refreshHz": 120,
+        "peakNits": 1000,
+        "hdr": false,
+        "protection": "Corning Gorilla Glass Victus+"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 8,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 13,
+        "video": "4K/30",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 25,
+        "wirelessW": 0,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 6",
+        "bluetooth": "5.3",
+        "nfc": true,
+        "usb": "USB-C 2.0",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP67",
+        "frame": "Plastic",
+        "back": "Glass",
+        "weightG": 209,
+        "thicknessMm": 8.2,
+        "biometrics": "Fingerprint (under display, optical)"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "compass",
+        "fingerprint"
+      ],
+      "notes": "Mid-range Galaxy A series with IP67 and 4 OS upgrades. Source: GSMArena."
+    },
+    {
+      "id": "motorola-moto-g-power-5g-2024",
+      "brand": "Motorola",
+      "model": "Moto G Power 5G (2024)",
+      "aliases": [
+        "Moto G Power 5G (2024)",
+        "XT2415-1",
+        "XT2415-3",
+        "XT2415V",
+        "moto g power 5g 2024"
+      ],
+      "codename": "",
+      "releaseDate": "2024-03-29",
+      "discontinued": false,
+      "osUpdatesUntil": null,
+      "securityUpdatesUntil": "2027-03-29",
+      "osUpdatePolicy": "1 OS upgrade + 3 years security updates",
+      "launchPriceUsd": 299,
+      "soc": "MediaTek Dimensity 7020",
+      "cpu": "Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+      "gpu": "IMG BXM-8-256",
+      "ramGb": 8,
+      "ramType": "LPDDR4X",
+      "storageGb": 128,
+      "storageType": "UFS 2.2",
+      "expandableStorage": true,
+      "display": {
+        "sizeInches": 6.7,
+        "resolution": "1080x2400",
+        "panel": "IPS LCD",
+        "refreshHz": 120,
+        "peakNits": 500,
+        "hdr": false,
+        "protection": "Unknown"
+      },
+      "camera": {
+        "mainMp": 50,
+        "ultrawideMp": 8,
+        "telephotoMp": 0,
+        "telephotoZoom": 0,
+        "frontMp": 16,
+        "video": "1080p@30",
+        "ois": true
+      },
+      "battery": {
+        "capacityMah": 5000,
+        "wiredW": 30,
+        "wirelessW": 15,
+        "reverseWirelessW": 0
+      },
+      "connectivity": {
+        "network": "5G",
+        "wifi": "Wi-Fi 6",
+        "bluetooth": "5.3",
+        "nfc": true,
+        "usb": "USB-C 2.0",
+        "satellite": false
+      },
+      "build": {
+        "ipRating": "IP52",
+        "frame": "Plastic",
+        "back": "Silicone polymer (eco leather)",
+        "weightG": 201,
+        "thicknessMm": 8.5,
+        "biometrics": "Fingerprint (side-mounted)"
+      },
+      "sensors": [
+        "accelerometer",
+        "gyroscope",
+        "proximity",
+        "compass",
+        "barometer",
+        "fingerprint"
+      ],
+      "notes": "2024 US Moto G Power 5G with Dimensity 7020 and wireless charging. Source: GSMArena."
     }
   ]
 }

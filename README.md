@@ -15,8 +15,10 @@ Droidrate reads your phone's hardware locally, looks up its specifications and o
 - **Every option rated**: CPU, GPU, efficiency, RAM capacity/type, storage capacity/speed/expandability, display panel/refresh/brightness/HDR/size/protection, main/ultra-wide/telephoto/selfie cameras, video, OIS, battery, wired/wireless/reverse charging, 5G, Wi-Fi, Bluetooth, NFC, USB, IP rating, biometrics, sensors, weight, OS updates, security updates, patch freshness, update policy, discontinued status, release age.
 - **Lifecycle awareness**: explicit badges and warnings when a device is discontinued, no longer gets OS upgrades, or — most importantly — no longer receives security patches. The difference between the hardware-only score and the final score is shown directly.
 - **Online-first with offline safety**: refreshes `data/devices.json` and `data/soc_tiers.json` over HTTPS, caches them locally, and falls back to the bundled catalog when offline. Optional Wikipedia context for matched devices.
-- **Rate or compare any phone**: search 77+ devices in the catalog, preview their score, and compare side by side with your own phone.
+- **Rate or compare any phone**: search 83+ devices in the catalog (community-maintained, cross-checked with GSMArena/manufacturer specs), preview their score, and compare side by side with your own phone.
 - **Material 3 UI**: dynamic color, light/dark/system themes, adaptive launcher icon, splash screen, no ads, no accounts.
+- **Legacy (Holo) theme**: optional "Legacy (Holo)" mode in Settings inspired by the Android 2.0–5.1.1 Holo look.
+- **GSI / emulator detection**: generic TrebleDroid/AOSP/GSI builds are labeled as "Generic System Image (GSI) / Emulator" instead of being misidentified as a retail phone.
 - **Privacy-first**: only `INTERNET` and `ACCESS_NETWORK_STATE` permissions. No location, contacts, analytics, or telemetry. Hardware readings stay on-device.
 
 ## Example scores

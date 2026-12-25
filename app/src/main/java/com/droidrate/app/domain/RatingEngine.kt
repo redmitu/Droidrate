@@ -141,6 +141,9 @@ object RatingEngine {
             if (detected?.isEmulator == true) {
                 add("Detected an emulator; hardware readings may be virtual")
             }
+            if (detected?.isGenericGsi == true) {
+                add("Generic GSI / TrebleDroid / AOSP build detected — no real phone model name can be identified")
+            }
             if (spec == null) {
                 add("Device not found in the online catalog — scored from on-device readings only")
             }
@@ -522,7 +525,7 @@ object RatingEngine {
                 wireless > 0 -> 5.0
                 else -> 1.5
             }
-            val reverse = b?.reverseWirelessW ?: 0
+            val reverse = b?.reverseWirelessW ?: 0.0
             val reverseScore = when {
                 reverse >= 10 -> 10.0
                 reverse >= 5 -> 8.0

@@ -8,14 +8,18 @@ specification data**.
 1. **Droidrate device catalog** — `data/devices.json`, served over HTTPS from
    this repository's `main` branch and refreshed by the app on launch.
    Contains curated manufacturer specifications, release dates, discontinued
-   flags and published OS/security update windows for 77+ Android devices.
+   flags and published OS/security update windows (community-maintained, with
+   specs cross-checked against manufacturer sheets and GSMArena where noted).
    Can be overridden in Settings with any compatible HTTPS catalog URL.
 2. **Droidrate SoC tier table** — `data/soc_tiers.json`, relative CPU/GPU/
-   efficiency classes for 72+ mobile platforms. These are heuristic classes,
+   efficiency classes for 74+ mobile platforms. These are heuristic classes,
    not measured benchmark scores.
-3. **Wikipedia API** — `en.wikipedia.org/w/api.php`, used for an optional short
+3. **GSMArena (reference)** — https://www.gsmarena.com/ is used as a public
+   spec reference when adding/verifying catalog entries (not scraped at runtime;
+   curated values are stored in `data/devices.json` with notes).
+4. **Wikipedia API** — `en.wikipedia.org/w/api.php`, used for an optional short
    sourced summary attached to the matched device. Never used to compute scores.
-4. **Bundled offline copy** — the same two JSON files ship inside the APK as
+5. **Bundled offline copy** — the same two JSON files ship inside the APK as
    assets, so the app still works without a connection. Successful online
    refreshes are cached locally.
 
@@ -48,6 +52,9 @@ labels the lower confidence.
   `updated` date. Regional SKUs and carrier variants can differ.
 - A curated catalog cannot cover every phone on Earth. You can contribute new
   entries, fix specs, or host your own catalog URL (see `CONTRIBUTING.md`).
+- Generic GSI / TrebleDroid / AOSP system images report no real phone model.
+  Droidrate detects these and labels them as "Generic System Image (GSI) /
+  Emulator" instead of guessing a retail device.
 - Security status for obscure or unlisted devices is conservative ("Unknown")
   and never silently assumed to be active.
 

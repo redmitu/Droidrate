@@ -17,7 +17,7 @@ data class AppSettings(
     val darkTheme: DarkTheme = DarkTheme.SYSTEM,
 )
 
-enum class DarkTheme { SYSTEM, LIGHT, DARK }
+enum class DarkTheme { SYSTEM, LIGHT, DARK, LEGACY }
 
 class SettingsStore(private val context: Context) {
 

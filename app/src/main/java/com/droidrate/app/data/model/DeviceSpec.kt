@@ -70,7 +70,7 @@ data class BatterySpec(
     val capacityMah: Int = 0,
     val wiredW: Int = 0,
     val wirelessW: Double = 0.0,
-    val reverseWirelessW: Int = 0,
+    val reverseWirelessW: Double = 0.0,
 )
 
 @Serializable

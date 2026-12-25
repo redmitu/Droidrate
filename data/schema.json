@@ -70,7 +70,7 @@
             "capacityMah": { "type": "integer" },
             "wiredW": { "type": "integer" },
             "wirelessW": { "type": "number" },
-            "reverseWirelessW": { "type": "integer" }
+            "reverseWirelessW": { "type": "number" }
           }
         },
         "connectivity": {
